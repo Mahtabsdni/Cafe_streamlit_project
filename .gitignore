@@ -1,0 +1,14 @@
+--pycache--/
+*.pyc
+
+venv/
+.venv/
+
+*.db
+
+.env
+
+.idea/
+.vscode/
+
+SRC/images
